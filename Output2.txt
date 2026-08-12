@@ -1,0 +1,7 @@
+Output--->
+Start
+End
+Promse 1
+Promse 2
+Timeout 2
+Timeout 1
